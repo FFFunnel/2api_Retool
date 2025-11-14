@@ -1,0 +1,8 @@
+[
+  {
+    "domain_name": "your-domain.retool.com",
+    "x_xsrf_token": "your-xsrf-token",
+    "accessToken": "your-access-token"
+  }
+]
+
